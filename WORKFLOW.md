@@ -25,7 +25,7 @@ flowchart TD
   Worker --> Engine[ReviewEngine]
   Engine -->|changed symbols| TS[tree-sitter WASM]
   Engine -->|related code| IDX[RepositoryIndexer<br/>pgvector search]
-  Engine -->|"bugs / security / performance / readability passes"| LLM[LLM provider<br/>mock, Anthropic, OpenAI, Gemini, Ollama]
+  Engine -->|"bugs / security / performance / readability passes"| LLM[LLM provider<br/>mock or a hosted / local model]
   Engine -->|inline comments + summary| GW[GitHub gateway<br/>Octokit or mock fixtures]
   GW --> GH
   Engine --> DB[(PostgreSQL + pgvector)]
@@ -108,7 +108,7 @@ Tables (see `backend/src/db/schema.ts`, migrations in `backend/drizzle/`):
 
 - **GitHub**: GitHub App (webhooks, review comments) and optional OAuth login. `GITHUB_MODE=mock` replaces it
   with local fixtures, which is what the live demo uses.
-- **LLM providers**: Anthropic, OpenAI, Google Gemini or Ollama, selected by `LLM_PROVIDER`; `mock` by default.
+- **LLM providers**: hosted APIs or a local Ollama server, selected by `LLM_PROVIDER` (implementations in `backend/src/llm/providers/`); `mock` by default.
 - **Redis**: only when `QUEUE_MODE=bullmq`.
 - **Neon Postgres**: database for the hosted demo.
 
