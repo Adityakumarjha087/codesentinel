@@ -1,6 +1,6 @@
 # CodeSentinel — AI Code Review GitHub App
 
-**Live:** [codesentinel-sigma.vercel.app](https://codesentinel-sigma.vercel.app) · see [Demo account](#demo-account) to sign in
+**Live:** [codesentinel-sigma.vercel.app](https://codesentinel-sigma.vercel.app) · see [Demo account](#demo-account) to sign in · how it works: [WORKFLOW.md](WORKFLOW.md)
 
 CodeSentinel is a GitHub App and web dashboard that reviews every pull request with an LLM. It runs
 four focused passes (bugs, security, performance, readability), posts inline review comments with
