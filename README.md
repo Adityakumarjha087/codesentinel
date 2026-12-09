@@ -1,5 +1,7 @@
 # CodeSentinel — AI Code Review GitHub App
 
+**Live:** [codesentinel-sigma.vercel.app](https://codesentinel-sigma.vercel.app) · see [Demo account](#demo-account) to sign in
+
 CodeSentinel is a GitHub App and web dashboard that reviews every pull request with an LLM. It runs
 four focused passes (bugs, security, performance, readability), posts inline review comments with
 one-click GitHub `suggestion` blocks plus one summary comment, and tracks how many suggestions
@@ -114,9 +116,12 @@ sequenceDiagram
 
 ## Screenshots
 
-Captured from the seeded demo stack with [`scripts/screenshots.mjs`](scripts/screenshots.mjs) (1440x900, fixture data only).
+Captured from the live demo (seeded fixture data only), desktop at 1440x900 and mobile at 390x844.
 
-![Overview dashboard](docs/screenshots/dashboard.png)
+| Light | Dark |
+|---|---|
+| ![Overview dashboard, light theme](docs/screenshots/dashboard.png) | ![Overview dashboard, dark theme](docs/screenshots/dashboard-dark.png) |
+
 _Overview: review volume, findings, acceptance rate and LLM cost, with findings over time stacked by severity._
 
 ![Review with Monaco diff and inline AI comments](docs/screenshots/review-diff.png)
@@ -133,6 +138,13 @@ _Repositories: monthly token budget usage, cost, index status and admin budget c
 
 ![Dark mode review](docs/screenshots/review-diff-dark.png)
 _The review page in dark mode._
+
+![Login page](docs/screenshots/login.png)
+_Login page in the light theme (demo accounts are in the [Demo account](#demo-account) section)._
+
+<img src="docs/screenshots/mobile.png" alt="Overview on a 390px wide phone" width="300">
+
+_Overview on a phone (390x844)._
 
 ## Local setup
 
