@@ -36,7 +36,7 @@ export default function OverviewPage() {
       {stats.isError && <ErrorState error={stats.error} onRetry={() => stats.refetch()} />}
       {stats.data && (
         <div className="space-y-6">
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <StatCard label="Reviews" value={formatNumber(stats.data.reviews.total)} hint={`${stats.data.reviews.completed} completed · ${stats.data.reviews.skipped} skipped`} icon={GitPullRequest} />
             <StatCard
               label="Findings"
@@ -63,7 +63,7 @@ export default function OverviewPage() {
             </CardContent>
           </Card>
 
-          <div className="grid gap-6 lg:grid-cols-2">
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
             <Card>
               <CardHeader>
                 <CardTitle>By category</CardTitle>
@@ -84,7 +84,7 @@ export default function OverviewPage() {
             </Card>
           </div>
 
-          <div className="grid gap-6 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
             <Card className="lg:col-span-2">
               <CardHeader className="flex-row items-center justify-between">
                 <CardTitle>Recent reviews</CardTitle>

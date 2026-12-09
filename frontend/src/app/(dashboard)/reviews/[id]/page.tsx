@@ -186,7 +186,7 @@ export default function ReviewDetailPage() {
         </Card>
       )}
 
-      <div className="grid gap-6 lg:grid-cols-5">
+      <div className="grid grid-cols-1 gap-6 lg:grid-cols-5">
         <section className="space-y-3 lg:col-span-3" aria-labelledby="findings-heading">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 id="findings-heading" className="text-lg font-semibold">
