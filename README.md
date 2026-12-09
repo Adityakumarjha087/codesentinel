@@ -17,10 +17,23 @@ Ollama) and a real GitHub App are selected with environment variables.
 | **App** | [codesentinel-sigma.vercel.app](https://codesentinel-sigma.vercel.app) |
 | **API docs** | [codesentinel-api-th9h.onrender.com/docs](https://codesentinel-api-th9h.onrender.com/docs) |
 | **Health** | [codesentinel-api-th9h.onrender.com/api/health](https://codesentinel-api-th9h.onrender.com/api/health) |
-| **Demo login** | click **Sign in with demo account** on the login page |
+| **Demo login** | see [Demo account](#demo-account) below |
 
 > Hosted on free tiers (Vercel + Render + Neon Postgres). The backend sleeps after 15 minutes idle, so the
 > first request can take about a minute — open the health link first. Demo limits: mock GitHub and LLM providers; GitHub OAuth login is not configured.
+
+## Demo account
+
+The login page no longer shows account names. On the live demo, sign in with one of the seeded users
+(there are no passwords: dev login is enabled and restricted to existing seeded users, which keep their stored role):
+
+| Username | Role | Can do |
+|---|---|---|
+| `demo-admin` | admin | everything, including token budgets and the Team page |
+| `maria-maint` | maintainer | triage findings (accept / dismiss) |
+| `victor-view` | viewer | read only |
+
+Type the username on the login page and click **Sign in with demo account**.
 
 ## Features
 
@@ -134,7 +147,7 @@ docker compose up -d --build  # postgres, redis, backend, worker, seed, frontend
 
 | Service | URL |
 | --- | --- |
-| Dashboard | http://localhost:20300 (sign in with the demo account) |
+| Dashboard | http://localhost:20300 (sign in with a [demo account](#demo-account)) |
 | API | http://localhost:20301 |
 | OpenAPI docs | http://localhost:20301/docs |
 | PostgreSQL | localhost:20310 (`codesentinel` / `codesentinel`) |
